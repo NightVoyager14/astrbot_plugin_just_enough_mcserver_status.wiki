@@ -1,1 +1,3 @@
-Welcome to the astrbot_plugin_just_enough_mcserver_status wiki!
+# 欢迎使用 AstrBot plugin Just Enough McServer Status
+
+这里是JEMSS的Github Wiki
