@@ -1,0 +1,1 @@
+Welcome to the astrbot_plugin_just_enough_mcserver_status wiki!
